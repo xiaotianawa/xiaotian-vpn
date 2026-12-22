@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 公告弹窗：标题 + 可滚动正文（正文由 AnnouncementContent 按 Markdown 生成） + “知道了”按钮 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog"
+    android:orientation="vertical"
+    android:paddingStart="20dp"
+    android:paddingTop="22dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="20dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="14dp"
+        android:textColor="@color/xt_text"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <com.xiaotian.vpn.widget.MaxHeightScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="ifContentScrolls">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </com.xiaotian.vpn.widget.MaxHeightScrollView>
+
+    <!-- 不可关闭的公告：代码里把它设为 GONE -->
+    <TextView
+        android:id="@+id/ok"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_login_button"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:textColor="@color/xt_on_primary"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- 仅更新弹窗（非强制）使用 -->
+    <TextView
+        android:id="@+id/later"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="@string/update_later"
+        android:textColor="@color/xt_text_secondary"
+        android:textSize="15sp"
+        android:visibility="gone" />
+</LinearLayout>

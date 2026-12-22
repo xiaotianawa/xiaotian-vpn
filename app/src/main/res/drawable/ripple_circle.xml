@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 圆形触摸反馈：范围严格限制在 View 自己的圆里，不会像 borderless 那样扩散到周围 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/xt_press">
+    <item android:id="@android:id/mask">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+</ripple>

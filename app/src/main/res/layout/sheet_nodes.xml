@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="16dp">
+
+    <View
+        android:layout_width="36dp"
+        android:layout_height="5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_handle" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="14dp"
+            android:paddingBottom="12dp"
+            android:text="@string/sheet_title"
+            android:textColor="@color/xt_text"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- 右上角闪电：只重测延迟，不更新配置 -->
+        <ImageView
+            android:id="@+id/refresh_btn"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginTop="1dp"
+            android:layout_marginEnd="10dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/refresh_nodes"
+            android:padding="10dp"
+            android:src="@drawable/ic_flash"
+            android:tint="@color/xt_primary" />
+    </FrameLayout>
+
+    <!-- 首次加载：只转圈，不写“加载中” -->
+    <FrameLayout
+        android:id="@+id/loading_box"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/loading_spinner"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_arc_spinner"
+            android:tint="@color/xt_primary" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/retry_view"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:background="@drawable/bg_row"
+        android:gravity="center"
+        android:text="@string/load_failed"
+        android:textColor="@color/xt_text_secondary"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+</LinearLayout>

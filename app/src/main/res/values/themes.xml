@@ -1,0 +1,25 @@
+<resources>
+    <!-- 基础主题：无 ActionBar，颜色全部走 xt_* 资源，深色模式由 values-night/colors.xml 接管 -->
+    <style name="Base.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/xt_primary</item>
+        <item name="colorOnPrimary">@color/xt_on_primary</item>
+        <item name="colorSurface">@color/xt_card</item>
+        <item name="colorOnSurface">@color/xt_text</item>
+        <item name="android:windowBackground">@color/xt_bg</item>
+        <item name="android:textColorPrimary">@color/xt_text</item>
+        <item name="android:textColorSecondary">@color/xt_text_secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.XT.BottomSheetDialog</item>
+    </style>
+
+    <style name="AppTheme" parent="Base.AppTheme" />
+
+    <style name="ThemeOverlay.XT.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.XT.BottomSheet</item>
+    </style>
+
+    <style name="Widget.XT.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/xt_card</item>
+    </style>
+</resources>

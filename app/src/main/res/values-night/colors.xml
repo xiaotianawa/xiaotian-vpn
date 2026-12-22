@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xt_primary">#2CC8BF</color>
+    <color name="xt_primary_light">#4FE0D6</color>
+    <color name="xt_primary_deep">#14A59D</color>
+    <color name="xt_primary_soft">#332CC8BF</color>
+    <color name="xt_pulse">#4D2CC8BF</color>
+
+    <color name="xt_bg">#000000</color>
+    <color name="xt_card">#1C1C1E</color>
+    <color name="xt_tabbar">#161618</color>
+    <color name="xt_text">#FFFFFF</color>
+    <color name="xt_text_secondary">#98989F</color>
+    <color name="xt_separator">#38383A</color>
+    <color name="xt_chevron">#58585C</color>
+    <color name="xt_press">#1FFFFFFF</color>
+    <color name="xt_switch_off">#39393D</color>
+    <color name="xt_handle">#48484A</color>
+
+    <color name="xt_link">#4DA3FF</color>
+
+    <color name="xt_latency_good">#30D158</color>
+    <color name="xt_latency_mid">#FFD60A</color>
+    <color name="xt_latency_bad">#FF453A</color>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xt_primary">#12ADA5</color>
+    <color name="xt_primary_light">#3DD6CB</color>
+    <color name="xt_primary_deep">#0C8F89</color>
+    <color name="xt_primary_soft">#1F12ADA5</color>
+    <color name="xt_pulse">#3D12ADA5</color>
+    <color name="xt_on_primary">#FFFFFF</color>
+
+    <color name="xt_bg">#F2F2F7</color>
+    <color name="xt_card">#FFFFFF</color>
+    <color name="xt_tabbar">#F9F9F9</color>
+    <color name="xt_text">#1C1C1E</color>
+    <color name="xt_text_secondary">#8E8E93</color>
+    <color name="xt_separator">#D1D1D6</color>
+    <color name="xt_chevron">#C7C7CC</color>
+    <color name="xt_press">#1F000000</color>
+    <color name="xt_switch_off">#E9E9EA</color>
+    <color name="xt_handle">#D1D1D6</color>
+
+    <color name="xt_link">#007AFF</color>
+
+    <!-- 延迟颜色：<=100 绿，101~300 黄，其余红 -->
+    <color name="xt_latency_good">#34C759</color>
+    <color name="xt_latency_mid">#E6A100</color>
+    <color name="xt_latency_bad">#FF3B30</color>
+</resources>
